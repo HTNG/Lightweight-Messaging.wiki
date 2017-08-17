@@ -1,0 +1,31 @@
+'''NOTE:'''
+Where appropriate, the following Attribute must be included in the Reservation section and NOT in the Guest Profile since it can be considered sensitive PII.
+
+;IsPhysicallyChallenged
+:Describes the customer's physical challenge.	When true, indicates the customer is physically challenged.  This should be considered for removal.
+
+= Reservation =
+This is a resource for a customer reservation.  A reservation is a contract between the guest and the hotel for the hotel to provide one or more rooms for a specified period of time at a specified price.
+
+== Operations ==
+;GET {reservationID}
+:Retrieves the reservation based on the ID
+;POST
+:Creates a new reservation, and returns the reservationID or confirmation number.  This may fail if the offer is no longer valid.
+;PUT {reservationID}
+:Updates an existing reservation.  This may fail if the requested changes cannot be made (for example, due to availability of inventory).  
+;DELETE {reservationID}
+:Does not delete, but cancels the reservation.
+
+== Attributes ==
+;Attribute1
+:Attribute1 description here
+;Attribute2
+:Attribute2 description here
+;Attribute3
+:Attribute3 description here
+;Attribute4
+:Attribute4 description here
+
+== References ==
+URL here
