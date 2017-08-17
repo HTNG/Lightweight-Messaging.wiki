@@ -1,0 +1,29 @@
+= Telephone=
+This format was chosen because it is simple, lightweight, and enables a dialable format.
+== Operations ==
+;N/A
+
+== Attributes ==
+;Number 
+:Telephone number assigned to a single location 
+;Type
+:Indicates type of technology associated with this telephone number, such as Voice, Data, Fax, Pager, Mobile, TTY, etc 
+;Location
+:Concierge, Front Desk, Operator, Fax, Wake-up call
+;Remark 
+:A comment
+;isPrimary
+:Not part of OTA, but indicates the user's prefered telephone number.
+
+== Example ==
+ {  
+  "type":"home",
+  "number":"+1 410 555 1212",
+  "isPrimary":true
+ }
+
+== References ==
+
+https://en.wikipedia.org/wiki/E.123
+
+https://technet.microsoft.com/en-us/library/cc772545(v=ws.10).aspx
