@@ -1,0 +1,10 @@
+= Date/Date Range =
+Dates and times should always be express in ISO8601 format. If a time is included it must include the appropriate timezone information.
+
+A Date Range is a pair of dates with the earliest date expressed first in the pair.  
+
+A date range as an ISO8601 String:
+<pre>"stay": "2015-12-25/2015-12-31"</pre>
+
+This might be expressed in JSON as:
+<pre>stay : {startDate :"2015-12-25", endDate : "2015-12-31"}</pre>
