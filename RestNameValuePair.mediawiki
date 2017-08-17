@@ -1,0 +1,12 @@
+= Name Value Pair =
+An data element that has a name and data associated with the name. Corresponds to a map or dictionary.
+
+== Attributes ==
+;Name
+:The name of the item
+;Value
+:The value of the item
+
+== References ==
+== Example JSON ==
+ { "name":"bed-type", "value":"queen" }
