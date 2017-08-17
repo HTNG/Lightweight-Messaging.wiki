@@ -1,0 +1,33 @@
+==Links==
+;OpenTravel Model Viewer
+:http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html
+;OpenTravel Available Status Messages
+:http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailGetRS.AvailStatusMessages.html
+;Basic Property Info
+:http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailRS.HotelStays.HotelStay.BasicPropertyInfo.html
+;OTA Room Amenity Documentation
+:http://ota-model.pilotfishtechnology.com/OTA/index.html?page=http%3A//ota-model.pilotfishtechnology.com/OTA/model/Format.OTA_DynamicPkgAvailRQ.DynamicPackage.Components.HotelComponent.RoomStays.RoomStay.RoomTypes.RoomType.Amenities.Amenity.html
+;List of valid OTA Room Amenity Types
+:http://confluence.skywidetech.com/pages/viewpage.action?pageId=1638830
+;2003A Common Types
+:http://www.opentravel.org/2003A/OTA_CommonTypes.xsd
+;Room Type Description
+:http://www.opentravel.org/2013A/OTA_HotelCommonTypes.xsd
+;HotelSearchCriteriaType-Criterion
+:http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html
+;Hotel Availability Request
+:http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailRQ.html
+;HTNG Customer Profile 2014B Specification
+:https://collaboration.htng.org/specs/documents.php?action=show&dcat=54&gdid=26571
+;FWIW -...how RoomKey data delivered from their API
+:https://roomkeyapi.azurewebsites.net/hotels/Hotel_1-1/guests/111?Key=ApiKey_1
+;Loyalty Accounts
+:http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_LoyaltyAccountRS.html
+;ISO 4217 Currency Codes
+:http://www.iso.org/iso/home/standards/currency_codes.htm
+;Wikipedia ISO4217
+:https://en.wikipedia.org/wiki/ISO_4217
+;Wikipedia Microsoft Telephone Number Format
+: https://en.wikipedia.org/wiki/Microsoft_telephone_number_format
+;Microsoft Canonical address format for phone numbers
+:https://technet.microsoft.com/en-us/library/cc728034.aspx
