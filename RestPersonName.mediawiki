@@ -1,0 +1,35 @@
+= Person Name=
+Utility object for representation of a person's name. 
+
+== Operations ==
+;N/A
+
+== Attributes ==
+;Prefix 
+:TODO: PASTE FROM OTA SPEC
+;PreferredName 
+:TODO: DEFINE
+;GivenName 
+:TODO: PASTE FROM OTA SPEC
+;MiddleName 
+:TODO: PASTE FROM OTA SPEC
+;Surname 
+:TODO: PASTE FROM OTA SPEC
+;Suffix 
+:TODO: PASTE FROM OTA SPEC
+;Title 
+:TODO: PASTE FROM OTA SPEC
+
+== Example == 
+ "personName":{
+  "surname":"Bradley",
+  "givenName":"Austin",
+  "preferredName":"Brad",
+  "prefix":"Mr."
+  "suffix": "III",
+  "Title": "President",
+  "middleName": "Charles"
+ }
+
+== References ==
+* http://ota-model.pilotfishtechnology.com/OTA/index.html?page=http%3A//ota-model.pilotfishtechnology.com/OTA/model/Format.OTA_DestActivityResRQ.DestActivityReservation.Travelers.Traveler.Profile.Customer.Address.html
