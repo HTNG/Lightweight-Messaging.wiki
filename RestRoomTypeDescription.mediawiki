@@ -1,0 +1,16 @@
+= RoomTypeDescription =
+Textual information regarding the room.
+
+
+== Operations ==
+
+
+== Attributes ==
+;Description
+:A description of the room type
+;Images
+:An array of images
+
+
+== References ==
+(Defined in file OTA_HotelCommonTypes.xsd , or a file it imports)
