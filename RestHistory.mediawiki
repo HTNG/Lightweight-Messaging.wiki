@@ -1,0 +1,45 @@
+= Stay History=
+This resource provides information about a guest's previous hotel stays.
+
+== Operations ==
+;GET 
+:Returns the first page in a paginated list of stays for the Guest with Profile identified by ID
+; POST
+:Creates a new stay history record for the Guest with Profile identified by ID
+
+== Parameters ==
+;offset
+:Depth into the pages of stay history resources of the first entry
+;limit
+:The number of entries to return
+;filter
+:Search criteria for stay history entries to return
+
+== Attributes ==
+;stay
+:The url identifying the stay record to add to the guest profile history.
+;Self
+:The url referring to the current page of stay history
+;Previous
+:The url referring to the prior page of stay history
+;Next
+:The url referring to the prior page of stay history
+;Count
+:The total number of stay history records
+;Stays
+:The set of urls referring to stays in this set of historical entries
+;Stay
+:The url referring to a specific stay associated with this guest profile. The specific details of the stay would be located at the resource url for the Stay.
+
+== TBD. Move these to Stay ==
+;Reservation
+:The URL to the [[Reservation]] associated with the stay
+;Loyalty Accruals
+:Set of urls to Loyalty Transactions for the Loyalty program associated with the guest at the time of the stay
+;Time Span
+:The actual date/time range of the stay. This may differ from the reservation itself
+;Review
+:The URL referring to the guest's [[Review]] of the stay experience
+
+== References ==
+/GuestProfiles/{id}/Stays
