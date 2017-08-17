@@ -1,0 +1,12 @@
+= BAR =
+The BAR is the Best Available Rate for any room in the hotel. 
+
+== Operations ==
+
+
+== Attributes ==
+;Rate
+:The best available rate for run of the house
+
+
+== References ==
