@@ -1,0 +1,32 @@
+= EMail =
+== Attributes ==
+;EmailAddress
+:The properly formatted email address
+;emailType
+:Defines the purpose of the e-mail address (e.g. personal, business, listserve). Enum should correspond with EAT (Email address type) code list.
+;TextFormat
+:Preferred email format text or HTML for example.
+;isValid
+:OTA ValidInd, this is a simple boolean that indicates that the email has been validated
+;lastValidated
+:Not part of OTA, but indicates the last date and time the address was validated
+;isPrimary
+:Not part of OTA, but indicates the user's prefered email.
+
+== Should We Include? ==
+;ShareMarketInd
+:May be "inherit, Yes, or No". Permission for sharing data for marketing purposes. If the value=Inherit, specifies data sharing permissions for marketing purposes.
+;ShareSyncInd
+:Permission for sharing data for synchronization of information held by other travel service providers. If the value=Inherit, specifies data sharing permissions for synchronization of information held by other travel service providers.
+
+== Example ==
+ {  
+  "emailType":"home",
+  "emailAddress":"azbradley101@tosspam.com",
+  "textFormat":"HTML",
+  "lastValidated":"2011-11-27",
+  "shareMarketInd":true
+ }
+
+== References ==
+OTA_CommonTypes.xsd
