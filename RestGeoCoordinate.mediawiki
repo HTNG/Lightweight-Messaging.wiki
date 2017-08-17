@@ -1,0 +1,38 @@
+= GeoCoordinate=
+This utility object is used to describe a geo-coordinate or point of interest. It is based on the IETF rfc-7946.  
+For more detail please follow the reference at the bottom of this page.
+
+== Attributes ==
+=== type ===
+One of the types; "Point", "MultiPoint", "LineString","MultiLineString", "Polygon", "MultiPolygon", and 
+"GeometryCollection", "Feature", or "FeatureCollection"
+=== geometry ===
+A Geometry object represents points, curves, and surfaces in
+coordinate space.  Every Geometry object is a GeoJSON object no
+matter where it occurs in a GeoJSON text.
+=== coordinates ===
+A position is an array of numbers.  There MUST be two or more
+elements.  The first two elements are longitude and latitude, or
+easting and northing, precisely in that order and using decimal
+numbers.  Altitude or elevation MAY be included as an optional third
+element.
+===properties===
+A standard extension point allowing the inclusion of a name value mapping to describe the location
+== Example ==
+  {
+       "type": "Feature",
+       "geometry": {
+         "type": "Point",
+         "coordinates": [102.0, 0.5]
+       },
+       "properties": {
+         "BusinessType": "Restaurant",
+         "BusinessName": "Smitties"
+       }
+  }
+
+
+== References ==
+https://tools.ietf.org/html/rfc7946
+
+http://www.opengeospatial.org/standards/kml/
