@@ -1,0 +1,20 @@
+= Award =
+The Link Utility Object is used to describe hyperlinks.  This is not a top level object. 
+
+== Operations ==
+None
+
+== Attributes ==
+;rel
+:The rel value describes the relationship of the linked entity to the current entity. 
+;href
+:The URL of the related entity. 
+
+== Example ==
+ {
+  "rel": "hotel",
+  "href": "/hotels/12345"
+ }
+
+== References ==
+https://spring.io/understanding/HATEOAS
