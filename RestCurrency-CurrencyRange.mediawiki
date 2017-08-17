@@ -1,0 +1,50 @@
+= CurrencyContext =
+The CurrencyContext is used to indicate the locale of the financial amounts expressed in the current scope of the document. This is a utility class not necessarily meant to be an independent resource.  The class is based on the ISO 4217 Standard.
+
+== Attributes ==
+;Currency Code
+:A Unique 3 letter identifier for the currency.  The first two letters are based on the ISO 3166 country code and the third letter is the first letter of the currency name.
+;Minor Unit
+:This is the number of decimal places to used for the minor unit of the currency. For example the currency USD (US Dollars) has a minor unit 2 designating that two digits follow the decimal.
+== Additional Attributes ==
+These attributes are included in the standard but are optional for HTNG purposes.
+;Entity
+:The country using the currency
+
+== Example == 
+ { 
+  "@currencyCode": "USD",
+  "@minorUnit": 2,  
+  "@entity": "US"
+ }
+
+= Currency Context with Amount =
+The document CurrencyContext may be overridden by establishing a new, temporary scope.
+
+== Example ==
+ {
+  "currencyContext": {
+    "@currencyCode": "MXN",
+    "@minorUnit": 2,  
+    "@entity": "MX"
+  },
+  "amount": 123.45
+ }
+
+= Currency Range =
+This utility class is used to represent a range of monetary amounts.
+== Attributes ==
+;Low Amount
+:The minimum amount in the range
+;High Amount
+:The maximum amount in the range
+
+== Example == 
+ { 
+  "highAmount": 123.00, 
+  "lowAmount": 100.00,
+ }
+
+== References ==
+http://www.iso.org/iso/home/standards/currency_codes.htm
+https://en.wikipedia.org/wiki/ISO_4217
