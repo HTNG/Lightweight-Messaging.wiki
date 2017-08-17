@@ -1,0 +1,27 @@
+'''Please rename page to 'SearchCriteria''''
+
+== SearchCriteria ==
+This resource represent criteria for a search.  The result is a collection of hotels meeting the criteria.
+
+== Operations ==
+;GET searchCriteria
+:Retrieve a collection of available search criteria
+;GET searchCriteria/criteriaID
+:retrieves an specific individual searchCriteria
+;PUT searchCriteria/criteriaID
+:creates or updates a custom search criteria
+:This allows a user to create their customized search and store it possibly sharing it with others
+;GET searchCriteria/search
+: returns a list of matching properties
+
+== Notes ==
+Consider implementing this as templates for search criteria.  The user-agent retrieves the template and can prompt for the attribute values to be provided.  The search conducts a faceted search on the data and filters the result as specific in the criteria.  For example a simple template for city search might prompt for city, state, and radius finding all hotels within the radius and then filtering the result by availability
+
+Filtering criteria may require access to profile. Consider if Profile resource reference should be provided instead of actual profile
+
+== References ==
+[http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html OTA HotelSearchCriteriaType  ]
+
+[http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailRQ.html OTA_HotelAvailRQ]
+
+OTA_HotelCommonTypes.xsd
