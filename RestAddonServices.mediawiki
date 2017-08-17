@@ -1,0 +1,41 @@
+==Attributes==
+;Service  
+:0..n - A Service object represents a non-room product provided to guests. Service products may have associated inventory and charges.A ServiceType class.
+;ID 
+:A unique identifying value assigned by the creating system. The ID attribute may be used to reference a primary-key value within a database or in a particular implementation.
+;Type
+:A reference to the type of object defined by the UniqueID element. Refer to OpenTravel Code List Unique ID Type (UIT).
+;Inclusive
+:Whether the price for this service is included in the room rate.
+;Values
+:False (or No), and True (or Yes).
+;RequestedIndicator
+:When true, the service has been requested by the guest.
+;ServiceInventoryCode 
+:The representation of the specific service being reserved.
+;ServiceRPH 
+:A unique ID for a service that may be referenced elsewhere in the schema.
+;Quantity 
+:The number of tickets, rounds of golf, etc. Also serves as the number of persons when pricing class is per person or per person per night.
+;ServicePricingType 
+:An enumerated type that defines how a service is priced. Values: Per stay, Per person, Per night, Per person per night, Per use.
+
+
+'''Subtypes –''' 
+
+;Service/Price -Price  
+:0..99 - Base charge and additional charges related to a room that includes such things as additional guest amounts, cancel fees, etc. Also includes Discount percentages, total amount, and the rate description.
+;MaxGuestApplicable 
+:Indicates the maximum number of guests at this rate.
+;MaxLOS
+:Indicates the maximum length of stay.
+;ExpireDateExclusiveIndicator 
+:When true, indicates that the ExpireDate is the first day after the applicable period (e.g. when expire date is Oct 15 the last date of the period is Oct 14).
+;AgeQualifyingCode
+:Defines an age range or age category of a guest (e.g., under 21, over 65, teen, infant). Refer to OpenTravel Code List Age Qualifying Code (AQC).
+;ExpireDate
+:Indicates the ending date.
+;ChargeType
+:The type of the amount being charged, e.g. per night. Refer to OpenTravel Code List Charge Type Code (CHG).
+;UnitMultiplier
+:Indicates the number of rate time units such as "3 Days".
