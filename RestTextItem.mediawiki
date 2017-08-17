@@ -1,0 +1,24 @@
+= Description =
+Textual information.
+
+
+== Operations ==
+
+
+== Attributes ==
+;TextItemID
+:When combined with locale is the unique identifier for this TextItem
+;Locale
+:is the locale for the language of the text for example en_us
+;Text
+:Is an array of text containing the descriptive content
+
+== Example ==
+ {
+  "textItemID": "10234",
+  "locale": "en-US",
+  "text": "Hello world."
+ }
+
+== References ==
+(Defined in file OTA_CommonTypes.xsd , or a file it imports)
