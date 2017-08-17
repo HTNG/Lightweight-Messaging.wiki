@@ -1,0 +1,19 @@
+= Award =
+The Award Utility Object is used to document awards or ratings assigned to a hotel.  This is not a top level object
+== Operations ==
+None
+
+== Attributes ==
+;Provider
+:The organization proving the rating or award.  Example: "AAA"
+;Rating
+:The rating assigned to the hotel by the provider.  Example: "3 Diamond"
+
+== Example ==
+ {
+  "provider": "Travelocity",
+  "rating": "5 stars"
+ }
+
+== References ==
+http://adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.DynamicPackage.Components.HotelComponent.RoomStays.RoomStay.BasicPropertyInfo.Award.html
