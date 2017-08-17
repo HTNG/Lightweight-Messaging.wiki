@@ -1,0 +1,1 @@
+These are not stand alone resources, but they are a model for data to match predefined best practices.
