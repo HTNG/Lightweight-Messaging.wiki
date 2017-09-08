@@ -1,23 +1,14 @@
-= TitleHere=
-Title description here...
+= Metadata =
+This object is used to contain any metadata elements that may be required by the implementation.  This is optional and all contents are optional.  The data provided in this object normally does not need to be persisted with the state of the object.
 
-== Operations ==
-;Operation1 
-:Operation1 description here
-;Operation2
-:Operation2 description here
-;Operation3
-:Operation3 description here
-
-== Attributes ==
-;Attribute1
-:Attribute1 description here
-;Attribute2
-:Attribute2 description here
-;Attribute3
-:Attribute3 description here
-;Attribute4
-:Attribute4 description here
-
+== Suggested Attributes ==
+;Hash or HMAC
+:An optional hash value to insure the content hasn't been modified
+;TimeStamp
+:Optional date and time of the message in IS) 8601 format
+;Correlation value
+:A value to uniquely identify related messages
+;Generation
+:number of times the object had been saved
 == References ==
 URL here
