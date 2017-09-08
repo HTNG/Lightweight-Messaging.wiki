@@ -44,6 +44,5 @@ Code samples on GitHub can be found here:   https://github.com/HTNG/Lightweight-
 
 [http://wiki.htng.org/mediawiki/images/d/db/HTNG_Focus_Area_Pagination.pdf Pagination Discussion]
 == Hold for discussion ==
-** [[RestBAR|BAR]]
 
 ** Discuss message integrity / HMAC
