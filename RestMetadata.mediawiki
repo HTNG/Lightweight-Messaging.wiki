@@ -18,6 +18,6 @@ The following attributes are optional and are simply suggestions for the type of
 ;Generation
 :number of times the object had been saved
 ;Version
-:Version of the resource
+:Version can mean anything you want, the API version, the schema version
 == References ==
 URL here
