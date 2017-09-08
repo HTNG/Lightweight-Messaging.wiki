@@ -9,6 +9,7 @@ These are the objects within the REST object Model as proposed by the Lightweigh
 * [[RestLocation|Location]]
 * [[RestHotel|Hotel]]
 ** [[RestBasicPropertyInfo|Basic Property Info]]
+** [[RestBAR|BAR]]
 ** [[RestRoomTypes|Room Types]]
 ***[[RestRoomTypeDescription|Room Type Description]]
 ** [[RestPackage|Packages]]
