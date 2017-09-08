@@ -2,6 +2,7 @@
 This object is used to contain any metadata elements that may be required by the implementation.  This is optional and all contents are optional.  The data provided in this object normally does not need to be persisted with the state of the object.
 
 == Suggested Attributes ==
+The following attributes are optional and are simply suggestions for the type of content that may exist in the Metadata object.
 ;Hash or HMAC
 :An optional hash value to insure the content hasn't been modified
 ;TimeStamp
@@ -14,5 +15,7 @@ This object is used to contain any metadata elements that may be required by the
 :A value to uniquely identify related messages
 ;Generation
 :number of times the object had been saved
+;Version
+:Version of the resource
 == References ==
 URL here
