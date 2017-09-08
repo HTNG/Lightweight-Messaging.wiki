@@ -26,6 +26,7 @@ These are the objects within the REST object Model as proposed by the Lightweigh
 ** [[RestTextItem|Text Item]]
 ** [[RestDate/DateRange|Date / Date Range]]
 ** [[RestCurrency/CurrencyRange|Currency / Currency Range]]
+** [[RestMetadata | Metadata]]
 ** [[RestPersonName | Person Name ]]
 ** [[RestTelephone | Telephone ]]
 ** [[RestAddress | Address ]]
