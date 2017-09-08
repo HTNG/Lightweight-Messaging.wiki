@@ -6,6 +6,10 @@ This object is used to contain any metadata elements that may be required by the
 :An optional hash value to insure the content hasn't been modified
 ;TimeStamp
 :Optional date and time of the message in IS) 8601 format
+;CreateTime
+:Date/Time the resource was created
+;ModifyTime
+:Date/Time resource was modified
 ;Correlation value
 :A value to uniquely identify related messages
 ;Generation
