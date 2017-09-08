@@ -5,6 +5,8 @@ This object is used to contain any metadata elements that may be required by the
 The following attributes are optional and are simply suggestions for the type of content that may exist in the Metadata object.
 ;Hash or HMAC
 :An optional hash value to insure the content hasn't been modified
+;Signature
+:A digital Signature for the object
 ;TimeStamp
 :Optional date and time of the message in IS) 8601 format
 ;CreateTime
