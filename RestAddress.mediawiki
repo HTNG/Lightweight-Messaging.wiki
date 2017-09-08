@@ -1,7 +1,7 @@
 = Address =
 The address object is used to capture the mailing address of a company or individual.  This is intended to be included within resources and is not a standalone resource.
 == Attributes ==
-;AddresseeName
+;AddresseeType
 :Name of the person to whom this address relates. This provides name information for a person. 
 ;Lines[String]
 :Array of strings containing the street name & number, and additional lines (for suite, building, apartment, etc).
