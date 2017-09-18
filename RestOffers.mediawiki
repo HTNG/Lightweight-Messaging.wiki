@@ -1,4 +1,5 @@
-= Offer =
+= Offers =
+NEEDS TO BE REDONE to reflect OFFERS, not OFFER
 This resource is created dynamically in response to an availability or offer request. Everything is a package within an offer (offers contain packages). A package will always contain a room but can also contain "other things". Packages can also ONLY consist of just a room. 
 
 Note: The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
