@@ -4,7 +4,9 @@ This is where the group documents all of the data elements described in the JSON
 
 These pages are documentation for a proposed REST model based on existing OTA and HTNG messages.  The idea is that the model can be implemented independently or as a facade on top of existing systems with support for the OTA messages.  This allows systems with legacy OTA/HTNG implementations to also benefit from the RESTful model.  The underlying representation of the messages my be either XML, JSON or any other markup language like YAML.
 
-Note: some data is linked or embedded based on the likelihood of highly volatile data, as well as segregation of data based on user privileges.  
+Note: some data is linked or embedded based on the likelihood of highly volatile data, as well as segregation of data based on user privileges. 
+
+Standards for linking inside JSON & RESTFUL implementations: JSON LD (Link Data), HAL, SIREN. 
 
 These are the objects within the REST object Model as proposed by the Lightweight Messaging Workgroup.
 
