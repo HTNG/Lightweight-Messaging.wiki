@@ -6,7 +6,7 @@ These pages are documentation for a proposed REST model based on existing OTA an
 
 Note: some data is linked or embedded based on the likelihood of highly volatile data, as well as segregation of data based on user privileges. 
 
-Best practices for linking inside JSON & RESTFUL implementations: JSON LD (Link Data), HAL, SIREN. 
+Best practices for linking inside JSON & RESTFUL implementations: JSON LD (Link Data), HAL, SIREN, HATEOS (HTML). 
 
 These are the objects within the REST object Model as proposed by the Lightweight Messaging Workgroup.
 
