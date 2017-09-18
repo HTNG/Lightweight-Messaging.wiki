@@ -1,0 +1,32 @@
+= Offer =
+This resource is created dynamically in response to an availability or offer request. Everything is a package within an offer (offers contain packages). A package will always contain a room but can also contain "other things". Packages can also ONLY consist of just a room. 
+
+Note: The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
+== Attributes ==
+;guestCount
+:Number of guests staying in the room
+;hotelID
+:Unique identifier for hotel making the offer
+;Hotel Name
+:User friendly name of the hotel
+;arrivalDate
+:Proposed arrival date
+;departueDate
+:Proposed departure date
+;Package
+:A list of all of the element included with the package offered.  This may simply be a room of a specified type or it may include breakfast, greens fees, lift tickets, etc. See [[RestPackage | Hotel Packages]]
+:This may be for the entire stay or on a nightly basis
+;Additions
+:A list of additional items that have been requested that are not a part of the packages.  This may include cribs, cots, tickets, etc...
+;OfferedPrice
+:This is the price before taxes that is offered
+;EstimatedTaxes
+:This is the estimate total of the taxes and fees that will be charged beyond the price
+;Estimated Total
+:This is the sum of the estimated taxes with the offered price.
+;PriceBasis
+:This an optional reference to allow the hotel to find how the offer was constructed.
+;OfferRules
+:These are the rules that govern the offer, for example requires minimum 3 night stay, or Sunday arrival.
+
+== References ==
