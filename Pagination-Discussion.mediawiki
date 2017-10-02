@@ -1,0 +1,64 @@
+Pagination
+Summary
+API Clients access information from a RESTful web service by submitting a request and accepting a response. When the response from the web service represents a collection of resources, a client may only need a fraction of the results. One commonly used approach for addressing this client need is to provide the collection as smaller sets, or pages.
+The lightweight working group seeks an appropriate approach to pagination that applies best practices, prior art within the existing HTNG web services standards, and guidance from organizations specializing in publishing APIs.
+Introduction
+HTNG is introducing a RESTful API standard for hotel technology system integration. One aspect of the standard addresses the API client’s need to navigate across a set of results from the API in a predictable fashion. This document describes key factors for addressing this need through pagination. Examples, history from existing HTNG standards, and guidance from API gateway related product vendors and experts are presented in the following sections. The resulting options are listed, along with the approach the HTNG Lightweight Working Group has deemed appropriate.
+Precedence
+Leading Examples
+In general, they provide support for pagination as request parameters.
+LinkedIn
+This personal branding site uses start and count
+Facebook
+This social anxiety inducing site uses offset and limit
+Google
+To be completed.
+Twitter
+page and rpp.
+
+
+
+
+Existing HTNG Standards
+To be completed by someone more knowledgeable than me.
+References
+RFC 5988: Web Linking
+The Internet Engineering Task Force (IETF) proposed a standard specification for relative links that may be included in the body of a server response. The links may be used to indicate previous and next pages of results. This will prevent a client from having to construct links, and may be used with the other practices from other references.
+
+http://tools.ietf.org/html/rfc5988#page6
+
+Apigee – Pagination Best Practices
+Apigee’s blog includes an article describing various pagination solutions of large players, and recommends the use of offset and limit:
+/dogs?limit=25&offset=50
+The blog also recommends defaults of offset 0, limit 10. The limit may be adjusted according to the data set size (lower for larger sets – pagination becomes more relevant).
+https://blog.apigee.com/detail/restful_api_design_can_your_api_give_developers_just_the_information
+
+Dynatrace – Pagination with NoSQL and RDBMS
+Recommends that the client use the last returned record identifier and a count. The author considers how to apply this to two approaches to implementation, and addresses the hints at the issue of sort order. 
+http://blog.dynatrace.com/2011/12/05/pagination-with-cassandra-and-what-we-can-learn-from-it/
+
+Atlassian
+Atlassian promotes a similar patter to limit and offset (limit and start). They also incorporate links.
+https://developer.atlassian.com/confdev/confluence-rest-api/pagination-in-the-rest-api
+
+Anecdotal Blog, Vinay Sahni
+Vinay’s recommendations stress the use of the IETF standard. He also suggests adding a response header to indicate the total count – X-Total-Count.
+
+http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#pagination
+
+
+Anecdotal Blog, My Way Solutions
+This blog also promotes limit and offset, with defaults of 20 and 0 respectively. It also mentions the use of X-Total-Count and linking. 
+http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+
+
+Options
+
+To be completed. Things to consider:
+1.	Terminology – recommend offset & limit
+2.	Asserting sort order
+3.	Applying defaults – 10,0 or 20,0, or something specific to the trade
+4.	Links
+5.	Total Count
+Conclusion
+To be completed .
