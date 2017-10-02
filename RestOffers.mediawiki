@@ -11,7 +11,7 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 :User friendly name of the hotel
 ;arrivalDate
 :Proposed arrival date
-;departueDate
+;departureDate
 :Proposed departure date
 ;Package
 :A list of all of the element included with the package offered.  This may simply be a room of a specified type or it may include breakfast, greens fees, lift tickets, etc. See [[RestPackage | Hotel Packages]]
