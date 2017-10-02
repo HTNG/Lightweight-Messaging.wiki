@@ -3,6 +3,6 @@ This is a collection of offer(s).
 
 Note: The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
 == Attributes ==
-;Offer - see the offer type
+;Offer - see the offer type - https://github.com/HTNG/Lightweight-Messaging/wiki/RestOffer
 
 == References ==
