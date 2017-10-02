@@ -50,7 +50,7 @@ These are the objects within the REST object Model as proposed by the Lightweigh
 
 Code samples on GitHub can be found here:   https://github.com/HTNG/Lightweight-Messaging
 
-[http://wiki.htng.org/mediawiki/images/d/db/HTNG_Focus_Area_Pagination.pdf Pagination Discussion]
+[[Pagination Discussion]]
 == Hold for discussion ==
 
 ** Discuss message integrity / HMAC
