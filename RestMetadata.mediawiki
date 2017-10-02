@@ -8,7 +8,7 @@ The following attributes are optional and are simply suggestions for the type of
 ;Signature
 :A digital Signature for the object
 ;TimeStamp
-:Optional date and time of the message in IS) 8601 format
+:Optional date and time of the message in IS0 8601 format
 ;CreateTime
 :Date/Time the resource was created
 ;ModifyTime
