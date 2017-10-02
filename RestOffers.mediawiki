@@ -7,5 +7,6 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 == Attributes ==
 ;Offer - see the offer type - https://github.com/HTNG/Lightweight-Messaging/wiki/RestOffer
 ;offerCriteria
+;metadata
 
 == References ==
