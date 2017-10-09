@@ -1,5 +1,3 @@
-'''Please rename page to 'SearchCriteria''''
-
 == SearchCriteria ==
 This resource represent criteria for a search.  The result is a collection of hotels meeting the criteria.
 
