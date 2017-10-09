@@ -25,4 +25,4 @@ The Location Object describes a location and provides a collection of hotel that
 :Link to a command that returns a list of Hotel objects within a radius of the location
 
 == References ==
-[http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html OTA HotelSearchCriteriaType  ]
+[http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html OTA HotelSearchCriteriaType  ] - need new link from Sandy Angel
