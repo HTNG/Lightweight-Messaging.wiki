@@ -1,0 +1,12 @@
+= Taxes=
+Title description here...
+
+== Attributes ==
+;taxID
+:A string corresponding to a certain type of tax that is calculated against a line item on a hotel bill.  Different types of purchases may incure different taxIDs.
+;amount
+:Amount shown to user as a result of tax calculation
+
+
+== References ==
+n/a
