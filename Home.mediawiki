@@ -24,11 +24,11 @@ These are the objects within the REST object Model as proposed by the Lightweigh
 * [[RestGuestProfile|Guest Profile ]]
 ** [[RestLoyalty|Loyalty]]
 ** [[RestHistory|History]]
+* [[RestAffiliation | Affiliation]]
 * [[RestOfferCriteria|OfferCriteria]]
 ** [[RestOffers|Offers]]
 ** [[RestOffer|Offer]]
 *[[RestUtility|Utility]] - these are utility objects for reuse across our messages
-** [[RestAffiliation | Affiliation]]
 ** [[RestImage|Image]]
 ** [[RestTextItem|Text Item]]
 ** [[RestDate/DateRange|Date / Date Range]]
