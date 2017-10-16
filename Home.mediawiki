@@ -18,6 +18,7 @@ These are the objects within the REST object Model as proposed by the Lightweigh
 ***[[RestRoomTypeDescription|Room Type Description]]
 * [[RestPackage|Packages]]
 ** [[RestAddonServices | Add-on Services]]
+** [[RestPackageComponents | Package Components]]
 * [[RestReservation|Reservation]]
 * [[RestAvailabilitySearchCriteria|Availability Search Criteria]]
 * [[RestGuestProfile|Guest Profile ]]
