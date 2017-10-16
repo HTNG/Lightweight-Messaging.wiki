@@ -5,7 +5,7 @@ Taxes are calculated based on revenue type with a corresponding revenueCode.
 ;revenueCode
 :A string corresponding to a certain type of tax that is calculated against a line item on a hotel bill.  Different types of revenue codes may result in different taxIDs.
 ;amount
-:Estimated amount of tax due by taxID.
+:Estimated amount of tax due by revenueCode.
 
 == References ==
 n/a
