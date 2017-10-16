@@ -1,5 +1,5 @@
 = Taxes =
-Taxes are calculated based on revenue type with a corresponding taxID.  
+Taxes are calculated based on revenue type with a corresponding revenueCode.  
 
 == Attributes ==
 ;revenueCode
