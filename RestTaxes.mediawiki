@@ -1,4 +1,4 @@
-= Taxes=
+= Taxes =
 Taxes are calculated based on revenue type with a corresponding taxID.  
 
 == Attributes ==
