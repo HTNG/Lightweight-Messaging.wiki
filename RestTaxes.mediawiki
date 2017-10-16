@@ -1,12 +1,11 @@
 = Taxes=
-Title description here...
+Taxes are calculated based on revenue type with a corresponding taxID.  
 
 == Attributes ==
 ;taxID
-:A string corresponding to a certain type of tax that is calculated against a line item on a hotel bill.  Different types of purchases may incure different taxIDs.
+:A string corresponding to a certain type of tax that is calculated against a line item on a hotel bill.  Different types of revenue codes may result in different taxIDs.
 ;amount
-:Amount shown to user as a result of tax calculation
-
+:Estimated amount of tax due by taxID.
 
 == References ==
 n/a
