@@ -11,7 +11,7 @@ An affiliation is a means of describing a relationship between people or organiz
 ;InverseRelationship
 :describes the reverse relationship
 ;details (array)
-:describes information about the relationship, like member number. Uses [Name Value Pair|RestNameValuePair] utility.
+:describes information about the relationship, like member number. Uses [[RestNameValuePair | Name Value Pair]] utility.
 
 == References ==
 None
