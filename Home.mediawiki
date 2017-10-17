@@ -11,7 +11,6 @@ Best practices for linking inside JSON & RESTFUL implementations: JSON LD (Link 
 These are the objects within the REST object Model as proposed by the Lightweight Messaging Workgroup.
 
 * [[RestLocation|Location]]
-** [[RestLocationSearchCriteria|Location Search Criteria]]
 * [[RestHotel|Hotel]]
 ** [[RestBasicPropertyInfo|Basic Property Info]]
 ** [[RestRoomTypes|Room Types]]
