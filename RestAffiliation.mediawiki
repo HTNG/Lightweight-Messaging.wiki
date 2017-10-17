@@ -1,5 +1,5 @@
 = Affiliation =
-An affiliation is a means of describing a relationship between people or organizations
+An affiliation is a means of describing a relationship between people or organizations.  This is different than a group affiliation (in the group block sense of the word); for example, this could be used to identify a corporate rate affiliated with Delaware North.
 
 == Attributes ==
 ;PersonID
