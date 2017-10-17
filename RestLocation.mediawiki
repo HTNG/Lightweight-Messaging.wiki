@@ -20,7 +20,7 @@ The Location Object describes a location and provides a collection of hotel that
 :This is a really long description of the location. For example
 :Baltimore/Washington International Thurgood Marshall Airport (IATA: BWI, ICAO: KBWI, FAA LID: BWI) is currently the largest, by passenger count, of three major airports serving the Baltimore/Washington Metropolitan Area in the United States, the other two being Ronald Reagan Washington National Airport and Washington Dulles International Airport. It is commonly referred to as BWI or BWI Marshall. Located next to the CDP Linthicum[3] in northern unincorporated Anne Arundel County, Maryland, the airport is about 10 miles (16 km) south of Baltimore[4] and 32 miles (51 km) northeast of Washington, D.C.[5] The airport is named after Thurgood Marshall, a Baltimore native who was the first African American to serve on the Supreme Court of the United States.
 ;Location Category
-:Attraction category code, such as "Airport", "Bridge" or "Bus Station". Allowed values taken from [[https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DACC | Attraction Category Code ]] 
+:Attraction category code, such as "Airport", "Bridge" or "Bus Station". Allowed values taken from [https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DACC Attraction Category Code ] 
 ;Location Geo Coordinates
 :Geographical Coordinates, for example see the [[RestGeoCoordinate | GeoCoordinate Utility Object]]
 ;Location getNearbyHotels
