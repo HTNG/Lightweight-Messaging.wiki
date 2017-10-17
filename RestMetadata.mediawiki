@@ -19,6 +19,8 @@ The following attributes are optional and are simply suggestions for the type of
 :number of times the object had been saved
 ;Version
 :Version can mean anything you want, the API version, the schema version
+;Links
+:Relational links to additional objects.  Includes a relationship and link.
 == Code Example ==
     "metadata":{ 
         "version":0.1,
