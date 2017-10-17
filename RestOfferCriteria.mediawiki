@@ -33,6 +33,61 @@ GET: {OfferCriteriaID}/Offers - retrieves a list of offers based on criteria
 * groupCode (for block rates, optional)
 * guestProfile (hyperlink, optional)
 
+== Sample Interactions ==
+[http://www.plantuml.com/plantuml/png/AyaioKbLKF9BBLVmJqjBBL88JaqiIivGuaeiBSdFAyrDIYtYSix9JCqhqRM3q5OAJgMPEIaAoKMP9Qb5cOaA-KbPgSabS5LWOvnXabOA0Vx18HYAKHJfmem6gZOoC5Gepop9KAWE3VAiHJMq62ZlxXe2aTBF1mj1J2f6DWAgDYYrk20_hpWL0000 New Offer Search]
+     ┌──────┐               ┌─────────────┐          ┌──────┐
+     │Client│               │OfferCriteria│          │Offers│
+     └──┬───┘               └──────┬──────┘          └──┬───┘
+        │────┐                                          │    
+        │    │ 1                                        │    
+        │<───┘ Build criteria object                    │    
+        │                                               │    
+        │                          │                    │    
+        │  2 POST criteria object  │                    │    
+        │ ─────────────────────────>                    │    
+        │                          │                    │    
+        │     3 201 with {URI}     │                    │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─                    │    
+        │                          │                    │    
+        │               4 GET {URI}/offers              │    
+        │ ──────────────────────────────────────────────>    
+        │                          │                    │    
+        │               5 Offers Response               │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─     
+     ┌──┴───┐               ┌──────┴──────┐          ┌──┴───┐
+     │Client│               │OfferCriteria│          │Offers│
+     └──────┘               └─────────────┘          └──────┘
+
+[http://www.plantuml.com/plantuml/png/ROt12e9054NtynKFzvAuTE56H5f4OVe1epxhXSt4p1EAwDyhHoEjvRtSSmyJTmXUsX13UYNBf0wmRLiqi4TfwgCdPCzQzUSAZKWwGiL-F0mIGuo6P0GPCjHZ0bsTi6Onc_Yn8oC8W-3pCdKRtL1x-tduAuC8TcMnt09hk9Vv-h7GJWvuYyFvetsLMLeuRgM7ok7scnktETgBLXQV Modify Existing Offer Search]
+     ┌──────┐                    ┌─────────────┐          ┌──────┐
+     │Client│                    │OfferCriteria│          │Offers│
+     └──┬───┘                    └──────┬──────┘          └──┬───┘
+        │     1 Get criteria object     │                    │    
+        │ ──────────────────────────────>                    │    
+        │                               │                    │    
+        │             2 200             │                    │    
+        │ <──────────────────────────────                    │    
+        │                               │                    │    
+        │────┐                          │                    │    
+        │    │ 3                        │                    │    
+        │<───┘ Modify criteria object   │                    │    
+        │                               │                    │    
+        │                               │                    │    
+        │ 4 PUT criteria object to {URI}│                    │    
+        │ ──────────────────────────────>                    │    
+        │                               │                    │    
+        │             5 202             │                    │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─                     │    
+        │                               │                    │    
+        │                 6 GET {URI}/offers                 │    
+        │ ───────────────────────────────────────────────────>    
+        │                               │                    │    
+        │                  7 Offers Response                 │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─    
+     ┌──┴───┐                    ┌──────┴──────┐          ┌──┴───┐
+     │Client│                    │OfferCriteria│          │Offers│
+     └──────┘                    └─────────────┘          └──────┘
+
 == References ==
 
 == Notes ==
