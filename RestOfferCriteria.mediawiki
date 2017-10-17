@@ -32,6 +32,12 @@ GET: {OfferCriteriaID}/Offers - retrieves a list of offers based on criteria
 * promoCode (specials, optional)
 * groupCode (for block rates, optional)
 * guestProfile (hyperlink, optional)
+* accessible
+* smoking
+* petsAllowed
+* bedCount (int)
+* bedTypeCode (BED) - see [https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DBED OTA Bed Type Code List]
+* roomViewTypeCode (RVT) - see [https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DRVT OTA Room View Type Code List]
 
 == Sample Interactions ==
 [http://www.plantuml.com/plantuml/png/AyaioKbLKF9BBLVmJqjBBL88JaqiIivGuaeiBSdFAyrDIYtYSix9JCqhqRM3q5OAJgMPEIaAoKMP9Qb5cOaA-KbPgSabS5LWOvnXabOA0Vx18HYAKHJfmem6gZOoC5Gepop9KAWE3VAiHJMq62ZlxXe2aTBF1mj1J2f6DWAgDYYrk20_hpWL0000 New Offer Search]
