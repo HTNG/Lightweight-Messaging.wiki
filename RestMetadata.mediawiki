@@ -20,7 +20,7 @@ The following attributes are optional and are simply suggestions for the type of
 ;Version
 :Version can mean anything you want, the API version, the schema version
 ;Links
-:Relational links to additional objects.  Includes a relationship and link.
+:Relational links to additional objects.  Includes a relationship and link. See [[RestLink | Links]]
 == Code Example ==
     "metadata":{ 
         "version":0.1,
