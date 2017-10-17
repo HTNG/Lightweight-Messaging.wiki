@@ -10,8 +10,8 @@ An affiliation is a means of describing a relationship between people or organiz
 :Identifies a unique organization
 ;InverseRelationship
 :describes the reverse relationship
-;details
-:describes information about the relationship, like member number
+;details (array)
+:describes information about the relationship, like member number. Uses [Name Value Pair|RestNameValuePair] utility.
 
 == References ==
 None
@@ -22,5 +22,7 @@ None
     "relationship": "is member of",
     "companyID": "AAA",
     "inverseRelationship": "has member",
-    "details : { "memberNumber":"202-12345-1234-2" }
+    "details": [
+        { "name":"memberId", "value":"1232-122132-1DASD2" }
+    ]
  }
