@@ -3,8 +3,11 @@ This page is being maintained by John Bell
 The Hotel resource
 
 == Operations ==
-;GET /hotels?city=[city]&arrivalDate=[ar-date]&departureDate=[do-date]&guestCount=[count]
+;GET /hotels?city={city}&arrivalDate={ar-date}&departureDate={do-date}&guestCount={count}
 :returns a list hotel resources
+
+;GET /hotels?lat=39.1774&long=76.6684&radius=5&units=mi
+:returns a list of hotels within 5mi of a given geopoint
 
 ;GET /hotels/{hotelId}
 :returns an individual hotel resource
