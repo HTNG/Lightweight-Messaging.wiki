@@ -1,4 +1,4 @@
-= Award =
+= Links =
 The Link Utility Object is used to describe hyperlinks.  This is not a top level object. 
 
 == Operations ==
