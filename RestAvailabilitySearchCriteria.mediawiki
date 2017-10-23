@@ -16,6 +16,62 @@ This resource represent criteria for a search.  The result is a collection of ho
 * text - a free-form text string
 * all attributes represented in [[RestSearchCriteria|Search Criteria]]
 
+== Sample Interactions == 
+[http://www.plantuml.com/plantuml/png/TO_D2e9G48NtFiNWNlfP2XKbKcugr1xWgWDEtBnn7PCGtptpfWZLQfWvvto7OMA9O1-nXeDYbB1z298Y8KdyX0Y5JdFR4XMhehebg2rF4XRihCrqOLUHp23LnAX9W4gkcFBecj8Cp1kSBfnFKVoL_9zmXj8kkfmle2REeRc4GJlMzI-KdRxtOvZb_ROHRo8Pui0AibNp-zvQ1Z9j-s13BE-gAF45 New Hotel Availability Search]
+     ┌──────┐          ┌──────────────────────────┐                 ┌──────┐
+     │Client│          │AvailabilitySearchCriteria│                 │Hotels│
+     └──┬───┘          └────────────┬─────────────┘                 └──┬───┘
+        │────┐                      │                                  │    
+        │    │    1                 │                                  │    
+        │<───┘ Build criteria object│                                  │    
+        │                           │                                  │    
+        │                           │                                  │    
+        │   2 POST criteria object  │                                  │    
+        │ ──────────────────────────>                                  │    
+        │                           │                                  │    
+        │      3 201 with {URI}     │                                  │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─                                   │    
+        │                           │                                  │    
+        │ 4 GET /hotels?availibilityCriteriaId={availibilityCriteriaId}│    
+        │ ─────────────────────────────────────────────────────────────>    
+        │                           │                                  │    
+        │                       5 Hotels Response                      │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─    
+     ┌──┴───┐          ┌────────────┴─────────────┐                 ┌──┴───┐
+     │Client│          │AvailabilitySearchCriteria│                 │Hotels│
+     └──────┘          └──────────────────────────┘                 └──────┘
+
+[http://www.plantuml.com/plantuml/png/XOxT2e9058JlzoaEtKVIfL0H8UL559OFiEenJsnkx1uZaTwzp9JeztA6cM-6YHL2pqk8mJkJPSfti4fJDB11QUAi9sJ1EYyE4HenKuGvzyVJaoGb8rB4PHER6M8q95sO8qFyKA2ZFSOilkVxuuRfmj1nEdxhBNL2QVc6-ty3N5Y7szSYi8Og3FpBhqFjEjINXjtMGZCgUpFdtXO6sLrDP8sX1jC2_6HKVVOlee4yJpom0TgZpYrU0G00 Modify Existing Hotel Availability Search]
+     ┌──────┐              ┌──────────────────────────┐             ┌──────┐
+     │Client│              │AvailabilitySearchCriteria│             │Hotels│
+     └──┬───┘              └────────────┬─────────────┘             └──┬───┘
+        │     1 Get criteria object     │                              │    
+        │ ──────────────────────────────>                              │    
+        │                               │                              │    
+        │             2 200             │                              │    
+        │ <──────────────────────────────                              │    
+        │                               │                              │    
+        │────┐                          │                              │    
+        │    │    3                     │                              │    
+        │<───┘ Modify criteria object   │                              │    
+        │                               │                              │    
+        │                               │                              │    
+        │ 4 PUT criteria object to {URI}│                              │    
+        │ ──────────────────────────────>                              │    
+        │                               │                              │    
+        │             5 202             │                              │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─                               │    
+        │                               │                              │    
+        │ 6 GET /hotels?availibilityCriteriaId={availibilityCriteriaId}│    
+        │ ─────────────────────────────────────────────────────────────>    
+        │                               │                              │    
+        │                       7 Hotels Response                      │    
+        │ <─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─    
+     ┌──┴───┐              ┌────────────┴─────────────┐             ┌──┴───┐
+     │Client│              │AvailabilitySearchCriteria│             │Hotels│
+     └──────┘              └──────────────────────────┘             └──────┘
+
+
 == Notes ==
 Consider implementing this as templates for search criteria.  The user-agent retrieves the template and can prompt for the attribute values to be provided.  The search conducts a faceted search on the data and filters the result as specific in the criteria.  For example a simple template for city search might prompt for city, state, and radius finding all hotels within the radius and then filtering the result by availability
 
