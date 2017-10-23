@@ -1,5 +1,5 @@
 = OfferCriteria =
-The search criteria utility object represents the search fields that are common between the [[RestOfferCriteria|Offer Criteria]] and  [[RestAvailabilityCriteria|Availability Search Criteria]] resources. 
+The search criteria utility object represents the search fields that are common between the [[RestOfferCriteria|Offer Criteria]] and  [[RestAvailabilitySearchCriteria|Availability Criteria]] resources. 
 
 == Attributes ==
 * stay (see Date Range Utility object)
