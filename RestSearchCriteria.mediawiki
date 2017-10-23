@@ -1,0 +1,29 @@
+= OfferCriteria =
+The search criteria utility object represents the search fields that are common between the [RestOfferCriteria | Offer Criteria] and  [RestAvailabilityCriteria | Availability Criteria] resources. 
+
+== Attributes ==
+* stay (see Date Range Utility object)
+** arrivalDate (ISO8601)
+** departureDate (ISO8601)
+* roomTypeID (optional)
+* roomCount (optional, defaults to 1)
+* guestCounts[] (default to 1 adult, optional)
+** ageCategory (AQC : AGE QUALIFYING CODE)
+** count (int)
+* rateCode (organizational discounts, optional)
+* promoCode (specials, optional)
+* groupCode (for block rates, optional)
+* guestProfile (hyperlink, optional)
+* accessible
+* Amenities ([[RestNameValuePair | Name Value Pair List]])
+** Examples
+*** smoking
+*** petsAllowed
+*** bedCount
+*** bedTypeCode (BED) - see [https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DBED OTA Bed Type Code List]
+*** roomViewTypeCode (RVT) - see [https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DRVT OTA Room View Type Code List]
+
+
+== References ==
+
+== Notes ==
