@@ -17,7 +17,7 @@ This resource represent criteria for a search.  The result is a collection of ho
 * all attributes represented in [[RestSearchCriteria|Search Criteria]]
 
 == Sample Interactions == 
-[http://www.plantuml.com/plantuml/png/TO_D2e9G48NtFiNWNlfP2XKbKcugr1xWgWDEtBnn7PCGtptpfWZLQfWvvto7OMA9O1-nXeDYbB1z298Y8KdyX0Y5JdFR4XMhehebg2rF4XRihCrqOLUHp23LnAX9W4gkcFBecj8Cp1kSBfnFKVoL_9zmXj8kkfmle2REeRc4GJlMzI-KdRxtOvZb_ROHRo8Pui0AibNp-zvQ1Z9j-s13BE-gAF45 New Hotel Availability Search]
+[http://www.plantuml.com/plantuml/png/XOxT2e9058JlzoaEtKVIfL0H8UL559OFiEenJsnkx1uZaTwzp9JeztA6cM-6YHL2pqk8mJkJPSfti4fJDB11QUAi9sJ1EYyE4HenKuGvzyVJaoGb8rB4PHER6M8q95sO8qFyKA2ZFSOilkVxuuRfmj1nEdxhBNL2QVc6-ty3N5Y7szSYi8Og3FpBhqFjEjINXjtMGZCgUpFdtXO6sLrDP8sX1jC2_6HKVVOlee4yJpom0TgZpYrU0G00 New Hotel Availability Search]
      ┌──────┐          ┌──────────────────────────┐                 ┌──────┐
      │Client│          │AvailabilitySearchCriteria│                 │Hotels│
      └──┬───┘          └────────────┬─────────────┘                 └──┬───┘
@@ -41,7 +41,7 @@ This resource represent criteria for a search.  The result is a collection of ho
      │Client│          │AvailabilitySearchCriteria│                 │Hotels│
      └──────┘          └──────────────────────────┘                 └──────┘
 
-[http://www.plantuml.com/plantuml/png/XOxT2e9058JlzoaEtKVIfL0H8UL559OFiEenJsnkx1uZaTwzp9JeztA6cM-6YHL2pqk8mJkJPSfti4fJDB11QUAi9sJ1EYyE4HenKuGvzyVJaoGb8rB4PHER6M8q95sO8qFyKA2ZFSOilkVxuuRfmj1nEdxhBNL2QVc6-ty3N5Y7szSYi8Og3FpBhqFjEjINXjtMGZCgUpFdtXO6sLrDP8sX1jC2_6HKVVOlee4yJpom0TgZpYrU0G00 Modify Existing Hotel Availability Search]
+[http://www.plantuml.com/plantuml/png/XP3D2e9G48NtFiNWNXANGaQ8c8iWIX_WgbDDtBoXKoJYkvU_IB_BSpZpdSCmiKJGlPGOl3iLJDa1LefHml8cI8gO9749EnHvSjGrSMMLNSynvfeh2JCsd6ckYxavCUOaRF2H8UaLgFY42MlVyuRJCMsmJ7Fa3zvQfRGltt3_Pu0DcoXyFGHMK4NReFurQ6Y7Pf8rThKFAfwcxuKmExPg8HeCTPW14AJpwhDVQnraMj5ZjrXSL5RW0m00 Modify Existing Hotel Availability Search]
      ┌──────┐              ┌──────────────────────────┐             ┌──────┐
      │Client│              │AvailabilitySearchCriteria│             │Hotels│
      └──┬───┘              └────────────┬─────────────┘             └──┬───┘
