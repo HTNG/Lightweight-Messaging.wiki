@@ -12,6 +12,10 @@ This resource represent criteria for a search.  The result is a collection of ho
 ;GET searchCriteria/search
 : returns a list of matching properties
 
+== Attributes ==
+* text - a free-form text string
+* all attributes represented in [[RestSearchCriteria|Search Criteria]]
+
 == Notes ==
 Consider implementing this as templates for search criteria.  The user-agent retrieves the template and can prompt for the attribute values to be provided.  The search conducts a faceted search on the data and filters the result as specific in the criteria.  For example a simple template for city search might prompt for city, state, and radius finding all hotels within the radius and then filtering the result by availability
 
