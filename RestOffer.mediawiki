@@ -43,6 +43,7 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 ;description
 :Cancellation penalty details.
 :guarantee
+;some text
 ;cardOnFile
 :A credit card that has already been stored on behalf of the hotel.
 ;deposit
