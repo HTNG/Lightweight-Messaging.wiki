@@ -33,7 +33,7 @@ The Hotel resource
 ;Chain name
 : The name of the hotel chain (e.g., Hilton, Marriott, Hyatt, Starwood).
 ;City Code
-: The IATA city code; for example DCA, ORD. <span style="color: red">'''''Can this be a UN locode?'''''</span>
+: The IATA city code; for example DCA, ORD. '''''Can this be a UN locode?'''''
 ;City Name
 : The name of the city the hotel is in
 ;Address
