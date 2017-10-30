@@ -14,7 +14,7 @@ The Hotel resource
 == Attributes ==
 ;Hotel ID
 : The primary resource identifier for the hotel.
-;BAR
+;BestAvailableRate
 :The "Best Available Rate" for the Hotel. How this is determined is up to the Brand or Hotel but, this is typically the lowest rate available at the hotel. This may also be a minimum and maximum rate.  This is an array.
 ;Hotel Code
 : The code that uniquely identifies a single hotel property. The hotel code is decided between vendors.
