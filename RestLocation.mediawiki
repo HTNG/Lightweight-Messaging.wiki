@@ -8,7 +8,7 @@ The Location Object describes a location and provides a collection of hotel that
 :returns the full location object
 
 == Attributes ==
-;Location ObjectID
+;Location ID
 :A Unique identifier for the location object
 ;Location Short Description
 :A location codename, such as an airport code. For example, "BWI".
