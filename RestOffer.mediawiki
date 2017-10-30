@@ -3,7 +3,7 @@ This resource is created dynamically in response to an availability or offer req
 
 Note: The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
 == Attributes ==
-;guestCount
+;guestCounts
 :Number of guests staying in the room
 ;hotelID
 :Unique identifier for hotel making the offer
