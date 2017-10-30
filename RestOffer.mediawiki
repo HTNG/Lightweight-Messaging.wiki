@@ -44,11 +44,11 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 :Cancellation penalty details.
 :guarantee
 ;cardOnFile
-:some text
+:A credit card that has already been stored on behalf of the hotel.
 ;deposit
-:some text
+:Money that is prepaid for a portion of the expected stay costs.
 ;prePay
-:some text
+:The full expected amount of the stay is paid in advance.
 
 
 
