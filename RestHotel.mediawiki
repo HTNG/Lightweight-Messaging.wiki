@@ -23,7 +23,7 @@ The Hotel resource
 ;Hotel Code Context
 :A text field used to communicate the context (or source of - ex Sabre, Galileo, Worldspan, Amadeus) the HotelReferenceGroup codes.
 ;Area ID
-: An identifier of an area as defined by a hotel reservation system.
+: An identifier of an area as defined by a hotel reservation system. This may be a zip or postal code or a UN locode for example.
 ;Brand Code
 : A code that identifies the brand or flag of a hotel, often used for independently-owned or franchised properties who are known by a specific brand.
 ;Brand name
@@ -33,7 +33,7 @@ The Hotel resource
 ;Chain name
 : The name of the hotel chain (e.g., Hilton, Marriott, Hyatt, Starwood).
 ;City Code
-: The IATA city code; for example DCA, ORD.
+: The IATA city code; for example DCA, ORD. '''can this be a UN locode?'''
 ;City Name
 : The name of the city the hotel is in
 ;Address
