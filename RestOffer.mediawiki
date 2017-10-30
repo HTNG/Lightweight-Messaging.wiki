@@ -18,11 +18,13 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 :This may be for the entire stay or on a nightly basis
 ;Additions
 :A list of additional items that have been requested that are not a part of the packages.  This may include cribs, cots, tickets, etc...
-;OfferedPrice
+;preTaxOffer
 :This is the price before taxes that is offered
-;EstimatedTaxes
-:This is the estimate total of the taxes and fees that will be charged beyond the price
-;Estimated Total
+;estimateFees
+:This is the estimate total of the fees that will be charged beyond the price
+;estimateTaxes
+:This is the estimate total of the taxes that will be charged beyond the price
+;totalCost
 :This is the sum of the estimated taxes with the offered price.
 ;PriceBasis
 :This an optional reference to allow the hotel to find how the offer was constructed.
