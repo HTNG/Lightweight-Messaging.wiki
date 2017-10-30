@@ -36,7 +36,7 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 :This an optional reference to allow the hotel to find how the offer was constructed.
 ;OfferRules
 :These are the rules that govern the offer, for example requires minimum 3 night stay, or Sunday arrival.
-;guarantee
+;cancellationPolicies
 :Guarantee describes the acceptable forms of guaranteeing the reservation.
 ;cancelBy
 :Date reservations must be cancelled by to avoid a penalty.
