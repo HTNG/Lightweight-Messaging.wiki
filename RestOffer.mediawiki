@@ -44,12 +44,9 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 :Cancellation penalty details.
 ;guarantee
 :Guarantee describes the acceptable forms of guaranteeing the reservation.  Values are 
-:* cardOnFile
-:A credit card that has already been stored on behalf of the hotel.
-;deposit
-:Money that is prepaid for a portion of the expected stay costs.
-;prePay
-:The full expected amount of the stay is paid in advance.
+:* cardOnFile - A credit card that has already been stored on behalf of the hotel.
+:* deposit - Money that is prepaid for a portion of the expected stay costs.
+:* prePay -The full expected amount of the stay is paid in advance.
 
 
 
