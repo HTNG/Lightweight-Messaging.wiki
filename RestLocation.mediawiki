@@ -5,24 +5,24 @@ The Location Object describes a location and provides a collection of hotel that
 ;GET location?category={category}&search={string} 
 :returns a list of matching locations
 ;GET location-id
-:returns the description of the location, the hotels URL, and the maximum radius supported
+:returns the full location object
 
 == Attributes ==
 ;Location ObjectID
 :A Unique identifier for the location object
 ;Location Short Description
-:Airport Code for example, BWI
+:A location codename, such as an airport code. For example, "BWI".
 ;Location Brief Description
-:Airport Name for example Baltimore/Washington Thurgood Marshall International Airport
+:A locations full Name. For example "Baltimore/Washington Thurgood Marshall International Airport".
 ;Location Long Description
-:This is a really long description of the location. For example
-:Baltimore/Washington International Thurgood Marshall Airport (IATA: BWI, ICAO: KBWI, FAA LID: BWI) is currently the largest, by passenger count, of three major airports serving the Baltimore/Washington Metropolitan Area in the United States, the other two being Ronald Reagan Washington National Airport and Washington Dulles International Airport. It is commonly referred to as BWI or BWI Marshall. Located next to the CDP Linthicum[3] in northern unincorporated Anne Arundel County, Maryland, the airport is about 10 miles (16 km) south of Baltimore[4] and 32 miles (51 km) northeast of Washington, D.C.[5] The airport is named after Thurgood Marshall, a Baltimore native who was the first African American to serve on the Supreme Court of the United States.
+:A paragraph describing the location. For example
+:"Baltimore/Washington International Thurgood Marshall Airport (IATA: BWI, ICAO: KBWI, FAA LID: BWI) is currently the largest, by passenger count, of three major airports serving the Baltimore/Washington Metropolitan Area in the United States, the other two being Ronald Reagan Washington National Airport and Washington Dulles International Airport. It is commonly referred to as BWI or BWI Marshall. Located next to the CDP Linthicum[3] in northern unincorporated Anne Arundel County, Maryland, the airport is about 10 miles (16 km) south of Baltimore[4] and 32 miles (51 km) northeast of Washington, D.C.[5] The airport is named after Thurgood Marshall, a Baltimore native who was the first African American to serve on the Supreme Court of the United States."
 ;Location Category
 :Attraction category code, such as "Airport", "Bridge" or "Bus Station". Allowed values taken from [https://www.pilotfishtechnology.com/modelviewers/OTA/index.html?page=https%3A//www.pilotfishtechnology.com/modelviewers/OTA/model/codelists/ota%3Fterm%3DACC Attraction Category Code ] 
 ;Location Geo Coordinates
 :Geographical Coordinates, for example see the [[RestGeoCoordinate | GeoCoordinate Utility Object]]
-;Location getNearbyHotels
+;Links, "Nearby Hotels"
 :Link to a command that returns a list of Hotel objects within a radius of the location
 
 == References ==
-[http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html OTA HotelSearchCriteriaType  ] - need new link from Sandy Angel
+[http://adriatic.pilotfish-net.com/ota-modelviewer/index.html?page=http%3A//adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_DynamicPkgAvailRQ.SearchCriteria.HotelSearch.HotelSearchCriteria.Criterion.html OTA HotelSearchCriteriaType] 
