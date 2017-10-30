@@ -12,15 +12,15 @@ The Hotel resource
 :returns an individual hotel resource
 
 == Attributes ==
-;Hotel ID
-: The primary resource identifier for the hotel.
+;ID
+: The primary resource identifier for the hotel.  This should be a UUID or GUID, and must be unique for the resource.
 ;BestAvailableRate
 :The "Best Available Rate" for the Hotel. How this is determined is up to the Brand or Hotel but, this is typically the lowest rate available at the hotel. This may also be a minimum and maximum rate.  This is an array.
-;Hotel Code
-: The code that uniquely identifies a single hotel property. The hotel code is decided between vendors.
-;Hotel Name
+;Code
+:The code that uniquely identifies a single hotel property. The hotel code is decided between vendors.
+;Name
 : Name of the hotel
-;Hotel Code Context
+;Code Context
 :A text field used to communicate the context (or source of - ex Sabre, Galileo, Worldspan, Amadeus) the HotelReferenceGroup codes.
 ;Area ID
 : An identifier of an area as defined by a hotel reservation system. This may be a zip or postal code or a UN locode for example.
