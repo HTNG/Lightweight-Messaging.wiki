@@ -15,7 +15,8 @@ The Hotel resource
 ;Hotel ID
 : The primary resource identifier for the hotel.
 ;BAR
-:The "Best Available Rate" for the Hotel. How this is determined is up to the Brand or Hotel
+:The "Best Available Rate" for the Hotel. How this is determined is up to the Brand or Hotel but
+:this is typically the lowest rate available at the hotel, but may also be a minimum and maximum rate.
 ;Hotel Code
 : The code that uniquely identifies a single hotel property. The hotel code is decided between vendors.
 ;Hotel Name
@@ -42,8 +43,6 @@ The Hotel resource
 :Collection of hotel contact numbers.
 ;Position
 :An element that identifies the geographic position of the hotel. For example see the [[RestGeoCoordinate|GeoCoordinate Utility Object]]
-;BAR
-:Best Available Rate, this is typically the lowest rate available at the hotel, but may also be a minimum and maximum rate.
 == References ==
 http://adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailGetRS.AvailStatusMessages.html
 
