@@ -31,7 +31,7 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 ;estimateTaxes
 :This is the estimate total of the taxes that will be charged beyond the price
 ;totalCost
-:This is the sum of the estimated taxes with the offered price.
+:This is the sum of the estimated taxes and fees with the offered price.
 ;PriceBasis
 :This an optional reference to allow the hotel to find how the offer was constructed.
 ;OfferRules
