@@ -16,6 +16,8 @@ The Basic Property Info resource
 :Identifies accessibility features (US-ADA compliance, etc).
 ;Security Features
 :Identifies security features, such as keyless entry, door-chain locks, flashing alarms, etc.
+;Currency Context
+:Describes the currency code used for any currency values contained within the document. Optional, cascading.
 ;Policies
 :A set of Policy information for this hotel.
 :*Check-in/Checkout times
