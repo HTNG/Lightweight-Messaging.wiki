@@ -22,7 +22,7 @@ The Basic Property Info resource
 :* Minimum Age Policy (optional)
 :* Others TBD
 ;Recreation
-:Identifies recreation facilities or amenities of interest, in a name - value pair format.
+:Identifies recreation facilities or amenities of interest, in a name - value pair format.  Utilizes the OTA REC code list.
 ;Transportation List
 :The Transportation List contains information about the transportation options between the hotel and various nearby facilities like airports, train stations, and bus stations.
 ;Parent URL
