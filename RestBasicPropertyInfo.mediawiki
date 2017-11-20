@@ -30,7 +30,7 @@ The Basic Property Info resource
 ;Parent URL
 :a URL that provides access to the parent Hotel record
 ;Services
-:Identifies business services of interest as listed numerically in the OpenTravel Code List..
+:Identifies business services of interest as listed numerically in the Business Service Code (BUS) OpenTravel List.
 ;Vendor Messages
 :A collection of vendor messages.
 
