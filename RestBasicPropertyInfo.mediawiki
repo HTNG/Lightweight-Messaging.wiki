@@ -22,7 +22,7 @@ The Basic Property Info resource
 :* Minimum Age Policy (optional)
 :* Others TBD
 ;Recreation
-:Identifies recreation facilities or amenities of interest.
+:Identifies recreation facilities or amenities of interest, in a name - value pair format.
 ;Transportation List
 :The Transportation List contains information about the transportation options between the hotel and various nearby facilities like airports, train stations, and bus stations.
 ;Parent URL
