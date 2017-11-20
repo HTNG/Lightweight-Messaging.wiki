@@ -14,6 +14,10 @@ The Basic Property Info resource
 :Hotel-level amenities (pool, etc) for searching. These align with OTA Hotel list "HAC" of amenity codes
 ;Hotel Features
 :Identifies features of a property.
+;Accessibility Features
+:Identifies accessibility features (US-ADA compliance, etc).
+;Security Features
+:Identifies security features, such as keyless entry, door-chain locks, flashing alarms, etc.
 ;Policies
 :A set of Policy information for this hotel.
 :*Check-in/Checkout times
