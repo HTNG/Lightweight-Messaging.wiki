@@ -9,14 +9,14 @@ John will develop the content for this (modify structure based on the below in e
 :Operation3 description here
 
 == Attributes ==
-;Attribute1
-:Attribute1 description here
-;Attribute2
-:Attribute2 description here
-;Attribute3
-:Attribute3 description here
-;Attribute4
-:Attribute4 description here
+guestCounts
+Total number of guests staying in the room
+adults
+Number of adults staying in the room
+children
+Number of children staying in the room
+childAges
+An array of the ages of the children staying in the room. This allows individual hotels to utilize their own business rules to determine appropriate rates based on varying ages of guests.
 
 == References ==
 URL here
