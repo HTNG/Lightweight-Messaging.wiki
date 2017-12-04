@@ -43,6 +43,7 @@ These are the objects within the REST object Model as proposed by the Lightweigh
 ** [[RestGeoCoordinate | GeoCoordinate]]
 ** [[RestTaxes | Taxes]]
 ** [[RestSearchCriteria | Search Criteria]]
+** [[RestGuestCounts | Guest Counts]]
 
 *[[RestTemplate|TEMPLATE]]
 *[[RestLinks|LINKS]]
