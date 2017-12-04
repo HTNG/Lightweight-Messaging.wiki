@@ -1,6 +1,5 @@
 = GuestCounts =
-John will develop the content for this
-
+John will develop the content for this (modify structure based on the below in each STUB where guestCounts occurs)
 == Operations ==
 ;Operation1 
 :Operation1 description here
