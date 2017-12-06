@@ -4,8 +4,22 @@ The Offers resource is simply a collection of offer resources.
 = Offer =
 The Offer resource is typically created dynamically in response to an OfferCriteria search request. An offer contains a package, a price for the package, and the rules that apply to the offer. A package is the list of things included in the stay, and should always contain a room but may also contain additions and add-ons to the room.  Some of these may be priced, while others are included at no cost.
 
-Note: The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
+Note: Offers are typically dynamic and are impacted by many variables including the customer, the available inventory, and other factors that change with time. The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
+
 == Attributes ==
+;offerId
+:Unique identifier for the offer
+;hotelID
+:Unique identifier for hotel making the offer
+;stayDates
+:arrival and departure dates or date range
+;totalRooms
+:the total number of rooms being offered
+;guests
+:a collection of guests that will be staying in the rooms.  The first member of the collection is the primary guest and is often the only guest on the reservation.
+;roomPackage
+:this complex item describes a room and all of the extras that might be included with the room and all of the chargeable add-on items that are also included.
+
 ;guestCounts
 :Total number of guests staying in the room
 ;adults
@@ -14,8 +28,6 @@ Note: The content-expires HTTP header is used to communicate to the client the w
 :Number of children staying in the room
 ;childAges
 :An array of the ages of the children staying in the room.  This allows individual hotels to utilize their own business rules to determine appropriate rates based on varying ages of guests.
-;hotelID
-:Unique identifier for hotel making the offer
 ;Hotel Name
 :User friendly name of the hotel
 ;arrivalDate
