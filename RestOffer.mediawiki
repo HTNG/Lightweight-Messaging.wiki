@@ -13,6 +13,8 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 :Unique identifier for hotel making the offer
 ;Hotel Name
 :User friendly name of the hotel
+;currencyContext
+:default currency values for this message. See [[RestCurrency-CurrencyRange]]
 ;stayDates
 :arrival and departure dates or date range
 ;totalRooms
@@ -30,7 +32,7 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 ;roomPackage.description
 :Description of the room package
 ;roomPackage.roomType
-: see [[RestRoomTypes]]
+:See [[RestRoomTypes]]
 
 
 ;Additions
