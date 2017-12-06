@@ -3,21 +3,21 @@ This page is being maintained by John Bell
 The Basic Property Info resource
 
 == Operations ==
-;GET /hotels/{hotelId}/basicpropertyinfo
+;GET /hotels/{hotelCode}/basicpropertyinfo
 :Returns the BasicPropertyInfo instance for the matching hotel
 
 == Attributes ==
-;Hotel Id: The code that uniquely identifies a parent hotel property.
+;Hotel Code: The code that uniquely identifies a parent hotel property.
 ;Awards
-:A collection of award elements that each identify the hotel rating and a source for that rating. 
+:A collection of award elements that each identify the hotel rating and a source for that rating. For example see the [[RestAward|Award Utility Object]
 ;Hotel Amenities
-:Hotel-level amenities (pool, etc) for searching. These align with OTA Hotel list "HAC" of amenity codes
+:Hotel-level amenities (pool, etc) for searching. These align with OTA Hotel list "HAC" of amenity codes. Utilizes the [[RestNameValuePair|NameValuePair Utility Object].
 ;Accessibility Features
-:Identifies accessibility features (US-ADA compliance, etc).
+:Identifies accessibility features (US-ADA compliance, etc). Utilizes the [[RestNameValuePair|NameValuePair Utility Object].
 ;Security Features
-:Identifies security features, such as keyless entry, door-chain locks, flashing alarms, etc.
+:Identifies security features, such as keyless entry, door-chain locks, flashing alarms, etc. Utilizes the [[RestNameValuePair|NameValuePair Utility Object].
 ;Currency Context
-:Describes the currency code used for any currency values contained within the document. Optional, cascading.
+:Describes the currency code used for any currency values contained within the document. Optional, cascading. Utilizes the [[RestCurrency-CurrencyRange#CurrencyContext|Currency Context Utility Object].
 ;Policies
 :A set of Policy information for this hotel.
 :*Check-in/Checkout times
