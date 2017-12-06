@@ -1,13 +1,7 @@
 = GuestCounts =
-John will develop the content for this (modify structure based on the below in each STUB where guestCounts occurs)
+Guest counts are used to calculate rates and offers.
 == Operations ==
-;Operation1 
-:Operation1 description here
-;Operation2
-:Operation2 description here
-;Operation3
-:Operation3 description here
-
+N/A
 == Attributes ==
 ;guestCounts
 :Total number of guests staying in the room
