@@ -18,23 +18,26 @@ The Basic Property Info resource
 :Identifies security features, such as keyless entry, door-chain locks, flashing alarms, etc. Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
 ;Currency Context
 :Describes the currency code used for any currency values contained within the document. Optional, cascading. Utilizes the [[RestCurrency-CurrencyRange#CurrencyContext|Currency Context Utility Object]].
-;Policies
-:A set of Policy information for this hotel.
-:*Check-in/Checkout times
-:* Pets Policy
-:* Smoking Policy
-:* Minimum Age Policy (optional)
-:* Others TBD
 ;Recreation
-:Identifies recreation facilities or amenities of interest, in a name - value pair format.  Utilizes the OTA REC code list.
-;Transportation List
+:Identifies recreation facilities or amenities of interest as defined in the OTA REC code list. Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
+;Transportation
 :The Transportation List contains information about the transportation options between the hotel and various nearby transportation hub facilities like airports, train stations, and bus stations.  Each entry identifies the hub, the distance to the hotel and the transportation options between the hub and the hotel.  Each transportation option may optionally include a typical cost.
-;Parent URL
-:a URL that provides access to the parent Hotel record
+:* Identifier
+:* Name
+:* Distance
+:** Value
+:** @Unit
+:* TransportationTypes
+:** Key
+:** Value
+:** ApproximateCost
+:** TypicalTravelTime
 ;Services
-:Identifies business services of interest as listed numerically in the Business Service Code (BUS) OpenTravel List.
+:Identifies business services of interest as listed numerically in the Business Service Code (BUS) OpenTravel List.  Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
 ;Vendor Messages
-:A collection of vendor messages, but not a replacement for typical marketing messages.  Appropriate examples may include "hotel under construction" or other variable information.
+:A collection of vendor messages, but not a replacement for typical marketing messages.  Appropriate examples may include "hotel under construction" or other variable information. Utilizes the [[RestTextItem|Text Item utility object]].
+;CheckinTime 
+;CheckoutTime
 
 == References ==
 [http://adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailRS.HotelStays.HotelStay.BasicPropertyInfo.html OpenTravel Basic Property Info]
