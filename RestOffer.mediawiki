@@ -11,32 +11,24 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 :Unique identifier for the offer
 ;hotelID
 :Unique identifier for hotel making the offer
+;Hotel Name
+:User friendly name of the hotel
 ;stayDates
 :arrival and departure dates or date range
 ;totalRooms
 :the total number of rooms being offered
+;guestCounts
+:See the [[RestGuestCounts]]
 ;guests
 :a collection of guests that will be staying in the rooms.  The first member of the collection is the primary guest and is often the only guest on the reservation.
 ;roomPackage
-:this complex item describes a room and all of the extras that might be included with the room and all of the chargeable add-on items that are also included.
-
-;guestCounts
-:Total number of guests staying in the room
-;adults
-:Number of adults staying in the room
-;children
-:Number of children staying in the room
-;childAges
-:An array of the ages of the children staying in the room.  This allows individual hotels to utilize their own business rules to determine appropriate rates based on varying ages of guests.
-;Hotel Name
-:User friendly name of the hotel
-;arrivalDate
-:Proposed arrival date
-;departueDate
-:Proposed departure date
-;Package
-:A list of all of the element included with the package offered.  This may simply be a room of a specified type or it may include breakfast, greens fees, lift tickets, etc. See [[RestPackage | Hotel Packages]]
-:This may be for the entire stay or on a nightly basis
+:This complex item describes a room and all of the extras that might be included with the room and all of the chargeable add-on items that are also included. A list of all of the elements included with the package offered.  This may simply be a room of a specified type or it may include breakfast, greens fees, lift tickets, etc. See This may be for the entire stay or on a nightly basis
+;roomPackage.ID
+:unique ID for the room package
+;roomPackage.packageCode
+:package code for interfacing with other systems
+;roomPackage.description
+:Description of the room package
 ;Additions
 :A list of additional items that have been requested that are not a part of the packages.  This may include cribs, cots, tickets, etc...
 ;preTaxOffer
