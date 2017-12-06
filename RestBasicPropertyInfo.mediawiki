@@ -1,6 +1,6 @@
 This page is being maintained by John Bell
 = Basic Property Info=
-The Basic Property Info resource
+The Basic Property Info resource is a sub-resource of a hotel which provides added detail about the property. 
 
 == Operations ==
 ;GET /hotels/{hotelCode}/basicpropertyinfo
@@ -21,17 +21,17 @@ The Basic Property Info resource
 ;Recreation
 :Identifies recreation facilities or amenities of interest as defined in the OTA REC code list. Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
 ;Transportation
-:The Transportation List contains information about the transportation options between the hotel and various nearby transportation hub facilities like airports, train stations, and bus stations.  Each entry identifies the hub, the distance to the hotel and the transportation options between the hub and the hotel.  Each transportation option may optionally include a typical cost.
-:* Identifier
-:* Name
-:* Distance
-:** Value
-:** @Unit
-:* TransportationTypes
-:** Key
-:** Value
-:** ApproximateCost
-:** TypicalTravelTime
+:The Transportation List contains information about the transportation options between the hotel and various nearby transportation hub facilities like airports, train stations, and bus stations.  Each entry identifies the hub, the distance to the hotel and the transportation options between the hub and the hotel.  Each transportation option may optionally include the following properties.
+:* Identifier - A unique Id for the transportation hub. 
+:* Name - A text string giving the formal name. 
+:* Distance - The distance from the hotel property.
+:** Value - The number of distance units.
+:** @Unit - The measure.
+:* TransportationTypes - a list of transport options for traversing from the hotel to the transportation hub.
+:** Key - A unique Id for the given type of transportation.
+:** Value - The practical name of the given type of transportation. 
+:** ApproximateCost - An estimated cost of travel from the hotel to the transportation hub on the given transportation type. 
+:** TypicalTravelTime - An expression giving an estimated time of travel from the hotel to the transportation hub on the given transportation type. 
 ;Services
 :Identifies business services of interest as listed numerically in the Business Service Code (BUS) OpenTravel List.  Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
 ;Vendor Messages
