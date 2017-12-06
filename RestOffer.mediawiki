@@ -29,6 +29,10 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 :package code for interfacing with other systems
 ;roomPackage.description
 :Description of the room package
+;roomPackage.roomType
+: see [[RestRoomType]]
+
+
 ;Additions
 :A list of additional items that have been requested that are not a part of the packages.  This may include cribs, cots, tickets, etc...
 ;preTaxOffer
