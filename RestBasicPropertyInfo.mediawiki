@@ -36,8 +36,8 @@ The Basic Property Info resource
 :Identifies business services of interest as listed numerically in the Business Service Code (BUS) OpenTravel List.  Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
 ;Vendor Messages
 :A collection of vendor messages, but not a replacement for typical marketing messages.  Appropriate examples may include "hotel under construction" or other variable information. Utilizes the [[RestTextItem|Text Item utility object]].
-;CheckinTime 
-;CheckoutTime
+;CheckInTime 
+;CheckOutTime
 
 == References ==
 [http://adriatic.pilotfish-net.com/ota-modelviewer/model/Format.OTA_HotelAvailRS.HotelStays.HotelStay.BasicPropertyInfo.html OpenTravel Basic Property Info]
