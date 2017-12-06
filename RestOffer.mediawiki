@@ -1,5 +1,8 @@
+= Offers = 
+The Offers resource is simply a collection of offer resources.
+
 = Offer =
-This resource is created dynamically in response to an availability or offer request. Everything is a package within an offer (offers contain packages). A package will always contain a room but can also contain "other things". Packages can also ONLY consist of just a room. 
+The Offer resource is typically created dynamically in response to an OfferCriteria search request. An offer contains a package, a price for the package, and the rules that apply to the offer. A package is the list of things included in the stay, and should always contain a room but may also contain additions and add-ons to the room.  Some of these may be priced, while others are included at no cost.
 
 Note: The content-expires HTTP header is used to communicate to the client the window during which the offer is valid.  
 == Attributes ==
