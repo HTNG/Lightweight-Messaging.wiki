@@ -33,10 +33,23 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 :Description of the room package
 ;roomPackage.roomType
 :See [[RestRoomTypes]]
-
-
-;Additions
-:A list of additional items that have been requested that are not a part of the packages.  This may include cribs, cots, tickets, etc...
+;roomPackage.roomRates
+:An array of prices for the room.  The room may have a different price for each day or range of dates.
+;roomPackage.roomRates.dates
+:The applicable dates for the room price
+;roomPackage.roomRates.basis
+:A code to identify the basis or source for the rate.
+;roomPackage.roomRates.price
+:The rate for the room portion of the package
+;roomPackage.roomRates.components
+:if necessary the breakdown components for the room rates.  This is where you can show breakout various fees.
+;roomPackage.roomAddons
+:A list of additional items that have been requested that are not a part of the packages but are billed for each night of the stay.  This may include cribs, cots, parking, etc...
+;roomPackage.roomRates.rateRules
+:The list of text listings of the rules that apply for the rate to be available, for example Sunday arrival.
+:Includes text attributes for rateRuleCode and description
+;roomPackage.additions
+:
 ;preTaxOffer
 :This is the price before taxes that is offered
 ;estimateFees
