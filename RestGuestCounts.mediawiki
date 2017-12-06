@@ -1,5 +1,5 @@
 = GuestCounts =
-Guest counts are used to calculate rates and offers.
+Guest counts are used to track the number of age categories of people expected to stay in the room.
 == Operations ==
 N/A
 == Attributes ==
