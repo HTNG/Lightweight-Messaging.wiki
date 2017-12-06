@@ -25,8 +25,8 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 :a collection of guests that will be staying in the rooms.  The first member of the collection is the primary guest and is often the only guest on the reservation.
 ;roomPackage
 :This complex item describes a room and all of the extras that might be included with the room and all of the chargeable add-on items that are also included. A list of all of the elements included with the package offered.  This may simply be a room of a specified type or it may include breakfast, greens fees, lift tickets, etc. See This may be for the entire stay or on a nightly basis
-;roomPackage.ID
-:unique ID for the room package
+;*roomPackage.ID
+:*unique ID for the room package
 ;roomPackage.packageCode
 :package code for interfacing with other systems
 ;roomPackage.description
