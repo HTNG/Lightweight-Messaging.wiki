@@ -43,30 +43,43 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 :The rate for the room portion of the package
 ;roomPackage.roomRates.components
 :if necessary the breakdown components for the room rates.  This is where you can show breakout various fees.
-;roomPackage.roomAddons
+;roomPackage.roomRates.roomAddons
 :A list of additional items that have been requested that are not a part of the packages but are billed for each night of the stay.  This may include cribs, cots, parking, etc...
 ;roomPackage.roomRates.rateRules
 :The list of text listings of the rules that apply for the rate to be available, for example Sunday arrival.
 :Includes text attributes for rateRuleCode and description
 ;roomPackage.additions
-:
+:A collections of additional items that might be included with the stay.  This might include champagne or flowers on arrival, theater or attractions tickets for example.
+;roomPackage.additions.addonID
+: an identifier for the addition
+;roomPackage.additions.description
+:description of the addition
+;roomPackage.additions.price
+:price of the addition
+;roomPackage.additions.basis
+:basis for the price or pricing code
+;roomPackage.additions.quantity
+:Number of units included
+
 ;preTaxOffer
 :This is the price before taxes that is offered
-;estimateFees
-:This is the estimate total of the fees that will be charged beyond the price
 ;estimateTaxes
 :This is the estimate total of the taxes that will be charged beyond the price
+;estimateFees
+:This is the estimate total of the fees that will be charged beyond the price
 ;totalCost
 :This is the sum of the estimated taxes and fees with the offered price.
-;PriceBasis
+;offerBasis
 :This an optional reference to allow the hotel to find how the offer was constructed.
 ;OfferRules
-:These are the rules that govern the offer, for example requires minimum 3 night stay, or Sunday arrival.
+:These are the optional rules that govern the offer, for example requires minimum 3 night stay, or Sunday arrival.
 ;cancellationPolicies
 :Various policies that the guest is subject to for reservations.  This can be an array of multiple policies.
 ;cancelBy
 :Date reservations must be cancelled by to avoid a penalty.
-;description
+;cancelBy.penalty
+:Cancellation penalty amount
+;cancelBy.description
 :Cancellation penalty details.
 ;guarantee
 :Guarantee describes the acceptable forms of guaranteeing the reservation.  Values are 
