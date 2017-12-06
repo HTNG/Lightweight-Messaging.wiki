@@ -9,9 +9,9 @@ The Basic Property Info resource
 == Attributes ==
 ;Hotel Code: The code that uniquely identifies a parent hotel property.
 ;Awards
-:A collection of award elements that each identify the hotel rating and a source for that rating. For example see the [[RestAward|Award Utility Object]
+:A collection of award elements that each identify the hotel rating and a source for that rating. For example see the [[RestAward|Award Utility Object]].
 ;Hotel Amenities
-:Hotel-level amenities (pool, etc) for searching. These align with OTA Hotel list "HAC" of amenity codes. Utilizes the [[RestNameValuePair|NameValuePair Utility Object].
+:Hotel-level amenities (pool, etc) for searching. These align with OTA Hotel list "HAC" of amenity codes. Utilizes the [[RestNameValuePair|NameValuePair Utility Object]].
 ;Accessibility Features
 :Identifies accessibility features (US-ADA compliance, etc). Utilizes the [[RestNameValuePair|NameValuePair Utility Object].
 ;Security Features
