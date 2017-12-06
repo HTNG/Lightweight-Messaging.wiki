@@ -30,7 +30,7 @@ Note: Offers are typically dynamic and are impacted by many variables including 
 ;roomPackage.description
 :Description of the room package
 ;roomPackage.roomType
-: see [[RestRoomType]]
+: see [[RestRoomTypes]]
 
 
 ;Additions
