@@ -3,8 +3,8 @@ The search criteria utility object represents the search fields that are common 
 
 == Attributes ==
 ;stay (see Date Range Utility object)
-** arrivalDate (ISO8601)
-** departureDate (ISO8601)
+:arrivalDate (ISO8601)
+:departureDate (ISO8601)
 ;roomTypeID (optional)
 ;roomCount (optional, defaults to 1)
 ;guestCounts[] (default to 1 adult, optional)
