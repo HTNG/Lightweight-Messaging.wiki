@@ -57,4 +57,3 @@ Code samples on GitHub can be found here:   https://github.com/HTNG/Lightweight-
 [[Pagination Discussion]]
 == Hold for discussion ==
 
-** Discuss message integrity / HMAC
