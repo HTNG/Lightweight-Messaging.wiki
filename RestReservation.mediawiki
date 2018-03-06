@@ -46,6 +46,15 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 :Attribute13 description here
 ;Room Type
 :Attribute14 description here
-
+;Room Rates
+:Attribute15 description here
+;Additions
+:Attribute16 description here
+;Total Rooms
+:Attribute17 description here
+;Currency Context
+:Attribute18 description here
+;Pretax Price
+:Attribute19 description here
 == References ==
 URL here
