@@ -18,14 +18,21 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 :Does not delete, but cancels the reservation.
 
 == Attributes ==
-;Attribute1
+;Reservation ID
 :Attribute1 description here
-;Attribute2
+;Confirmation Number
 :Attribute2 description here
-;Attribute3
+;Guest Last Name
 :Attribute3 description here
-;Attribute4
+;Guest ID
 :Attribute4 description here
-
+;Guest ID
+:Attribute4 description here
+;Guest ID
+:Attribute4 description here
+;Guest ID
+:Attribute4 description here
+;Guest ID
+:Attribute4 description here
 == References ==
 URL here
