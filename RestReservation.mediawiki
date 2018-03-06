@@ -26,13 +26,13 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 :Attribute3 description here
 ;Guest ID
 :Attribute4 description here
-;Guest ID
-:Attribute4 description here
-;Guest ID
-:Attribute4 description here
-;Guest ID
-:Attribute4 description here
-;Guest ID
-:Attribute4 description here
+;Is Cancelled
+:Attribute5 description here
+;Group Reservation ID
+:Attribute6 description here
+;Hotel ID
+:Attribute7 description here
+;Hotel Name
+:Attribute8 description here
 == References ==
 URL here
