@@ -39,7 +39,14 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 * Arrival - The arrival date of the guest.  
 * Departure - The departure date of the guest.
 ;Room Package
-:Attribute12 description here
+:A package under which this reservation is booked.
+* Package ID
+* Package Code
+* Description
+* Guest Counts
+** Adult
+** Children
+** Child Ages
 ;Guests
 :Attribute13 description here
 ;Room Type
