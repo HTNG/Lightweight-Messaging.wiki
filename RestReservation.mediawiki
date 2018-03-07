@@ -56,5 +56,13 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 :Attribute18 description here
 ;Pretax Price
 :Attribute19 description here
+;Estimate Tax
+:Attribute20 description here
+;Total Cost
+:Attribute21 description here
+;Guarantee
+:Attribute22 description here
+;Deposits
+:Attribute23 description here
 == References ==
 URL here
