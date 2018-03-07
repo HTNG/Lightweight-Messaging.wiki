@@ -19,27 +19,27 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 
 == Attributes ==
 ;Reservation ID
-:Attribute1 description here
+:Uniquely identifies the reservation.
 ;Confirmation Number
-:Attribute2 description here
+:The confirmation number of the system of record.
 ;Guest Last Name
-:Attribute3 description here
+:The last name or surname of the guest.
 ;Guest ID
-:Attribute4 description here
+:Uniquely identifies the guest.  
 ;Is Cancelled
-:Attribute5 description here
+:When this attribute is set to true this reservation has been cancelled.
 ;Group Reservation ID
-:Attribute6 description here
+:Identifies a group for which this guest is a part of.
 ;Hotel ID
-:Attribute7 description here
+:A unique identifier for the hotel.
 ;Hotel Name
-:Attribute8 description here
+:The name of the hotel.
 ;Stay Dates
-:Attribute9 description here
+:Specifies the arrival and departure dates for this stay.
 ;Arrival
-:Attribute10 description here
+:The arrival date of the guest.  
 ;Departure
-:Attribute11 description here
+:The departure date of the guest.
 ;Room Package
 :Attribute12 description here
 ;Guests
