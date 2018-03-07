@@ -3,15 +3,15 @@ An affiliation is a means of describing a relationship between people or organiz
 
 == Attributes ==
 ;PersonID
-:Identifies a unique person
+:Uniquely identifies a person.
 ;Relationship
-:describes the relationship between the person and the organization
+:Describes the relationship between the person and the organization.
 ;OrganizationID
-:Identifies a unique organization
+:Identifies a unique organization.
 ;InverseRelationship
-:describes the reverse relationship
-;details (array)
-:describes information about the relationship, like member number. Uses [[RestNameValuePair | Name Value Pair]] utility.
+:Describes the reverse relationship.
+;Details (array)
+:Describes information about the relationship, like member number. Uses [[RestNameValuePair | Name Value Pair]] utility.
 
 == References ==
 None
