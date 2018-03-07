@@ -40,13 +40,13 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 * Departure - The departure date of the guest.
 ;Room Package
 :A package under which this reservation is booked.
-* Package ID
-* Package Code
-* Description
-* Guest Counts
-** Adult
-** Children
-** Child Ages
+* Package ID - A unique identifier for the package.
+* Package Code - A code to identify the package in the system of record.
+* Description - A description of the package.
+* Guest Counts - The number of guests for this reservation broken down by adults and children.
+** Adult - The number of adults for this reservation
+** Children - The number of children for this reservation.
+** Child Ages - The ages of the children for this reservation.
 ;Guests
 :Attribute13 description here
 * Profile ID
