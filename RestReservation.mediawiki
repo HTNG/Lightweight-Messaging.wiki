@@ -36,7 +36,7 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 :The name of the hotel.
 ;Stay Dates
 :Specifies the arrival and departure dates for this stay.
-;Arrival
+* Arrival
 :The arrival date of the guest.  
 ;Departure
 :The departure date of the guest.
