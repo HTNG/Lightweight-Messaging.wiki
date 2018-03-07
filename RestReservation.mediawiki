@@ -49,10 +49,20 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 ** Child Ages
 ;Guests
 :Attribute13 description here
+* Profile ID
+* Guest Full Name
 ;Room Type
-:Attribute14 description here
+:This is a link to a hotel room type object.
+* Room Type Description
 ;Room Rates
 :Attribute15 description here
+* Dates
+* Basis
+* Package Price
+* Package Components - An array of components that belong to the package.
+** Component ID - A unique identifier for the component.
+** Description - A description of the component.
+** Price - The price of the component.
 ;Additions
 :Attribute16 description here
 ;Total Rooms
