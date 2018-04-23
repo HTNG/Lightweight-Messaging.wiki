@@ -64,9 +64,12 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 ** Description - A description of the component.
 ** Price - The price of the component.
 * RoomAdd-ons - An array of add ons that belong to the package.
-** AddonID - A unique identifier for the addon
+** AddonID - A unique identifier for the addon.
 ** Description - A description of the add on.
 ** Price - the price of the add on.
+* RateRules - An array of rules associated to the rate.
+** RateRuleCode - A code that identifies the rate rule.
+** Description - A description of the rate rule.
 ;Total Rooms
 :Attribute17 description here
 ;Currency Context
