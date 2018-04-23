@@ -76,19 +76,20 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 * price - the price of the add on.
 * basis - 
 * quantity - the number of the add ons.
-;Total Rooms
-:Attribute17 description here
-;Currency Context
-:Attribute18 description here
-;Pretax Price
-:Attribute19 description here
-;Estimate Tax
-:Attribute20 description here
-;Total Cost
-:Attribute21 description here
-;Guarantee
-:Attribute22 description here
-;Deposits
-:Attribute23 description here
+;Total Rooms - the total number of rooms booked on this reservation.
+;Currency Context - 
+* currencyCode - a code that identifies the currency for this reservation.
+* minor unit - the number of decimal places used to express the minor unit for the currency.
+* entity - the residing country of the currency.
+;Pretax Price - the price before tax.
+;Estimate Tax - an estimate of taxes for this reservation.
+;Total Cost - the total cost of the reservation including taxes.
+;Guarantee - the guarantee policy information.
+* cancelBy - the date and time by which the reservation must be canceled to avoid a cancellation fee.
+* penalty - the penalty to be incurred if the reservation is canceled after the cancel by date/time.
+* description - the description of the guarantee policy.
+;Deposits - deposit information for the reservation.
+* depositAmount - the amount of the deposit received.
+* dateReceived - the date on which the deposit was received.
 == References ==
 URL here
