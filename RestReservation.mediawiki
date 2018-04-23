@@ -63,7 +63,7 @@ This is a resource for a customer reservation.  A reservation is a contract betw
 ** Component ID - A unique identifier for the component.
 ** Description - A description of the component.
 ** Price - The price of the component.
-;RoomAdd-ons - An array of add ons that belong to the package.
+* RoomAdd-ons - An array of add ons that belong to the package.
 ** AddonID - A unique identifier for the addon
 ** Description - A description of the add on.
 ** Price - the price of the add on.
